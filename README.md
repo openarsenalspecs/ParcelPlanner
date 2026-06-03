@@ -1,93 +1,213 @@
 # ParcelPlanner
 
+**Built on Public Law, Open to the Public.**
 
+ParcelPlanner is an AGPL 3.0+ open-source property intelligence platform that helps users determine what can legally be built, modified, or developed on a parcel of land—and where they should buy property based on their development goals.
 
-## Getting started
+It combines zoning intelligence, legal research, development feasibility analysis, rental income modeling, and AI-assisted strategy generation grounded exclusively in official government law and regulatory documents.
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+---
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+## Core Features
 
-## Add your files
+### Property Intelligence Engine
+- Parcel-level analysis of land use potential
+- Jurisdiction detection (city, county, state)
+- Zoning classification identification
+- Overlay and special district detection
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+### Zoning & Legal Analysis Module
+- Reads municipal zoning ordinances
+- Interprets county land development codes
+- Identifies permitted, conditional, and prohibited uses
+- ADU eligibility detection
+- Tiny home legality analysis
+- Multi-family conversion rules
+- Rental restriction analysis (long-term & short-term)
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/Roxanne_Ardary/parcelplanner.git
-git branch -M main
-git push -uf origin main
-```
+### Buyer Opportunity Discovery Module
+- Reverse-search jurisdictions based on user goals
+- “Where can I build this?” analysis engine
+- ADU-friendly municipality ranking
+- Tiny home legality by region comparison
+- Duplex and multi-family expansion screening
+- Land acquisition recommendation engine
 
-## Integrate with your tools
+### Development Opportunity Engine
+- Identifies viable construction options:
+  - Accessory Dwelling Units (ADUs)
+  - Garage conversions
+  - Detached rental units
+  - Tiny homes (where legal)
+  - Duplex/triplex conversions
+  - Room rental strategies
+- Classifies opportunities as:
+  - Allowed
+  - Conditional
+  - Prohibited
 
-* [Set up project integrations](https://gitlab.com/Roxanne_Ardary/parcelplanner/-/settings/integrations)
+### Buildability Analysis
+- Setback calculations
+- Lot coverage analysis
+- Floor area ratio evaluation
+- Parking requirement assessment
+- Utility access feasibility checks
 
-## Collaborate with your team
+### Financial & Rental Analysis
+- Market rent estimation
+- Cash flow modeling
+- ROI calculations
+- Cap rate estimation
+- Payback period analysis
+- Investment scenario comparison
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+### Strategy Engine
+- Converts legal + financial data into actionable plans
+- Multi-strategy comparisons (ADU vs conversion vs new build)
+- Risk and constraint scoring
+- Step-by-step development roadmaps
 
-## Test and Deploy
+### AI Research Assistant
+- Natural language property questions
+- Legal explanation of zoning codes
+- Regulation interpretation (based on official sources only)
+- Strategy recommendations grounded in law
 
-Use the built-in continuous integration in GitLab.
+### Government Source Verification System
+- Validates official zoning documents
+- Tracks ordinance version history
+- Ensures only government-issued sources are used
+- Detects superseded or outdated regulations
+- Maintains audit trail of legal references
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+---
 
-***
+## Data & Source Policy
 
-# Editing this README
+ParcelPlanner is strictly grounded in **official public law only**.
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+### Allowed Sources
+- State statutes and administrative codes
+- Municipal ordinances and zoning codes
+- County land development regulations
+- Unified Development Codes (UDC)
+- Official zoning maps and GIS systems
+- Government planning and permitting documents
+- Court rulings and administrative decisions
 
-## Suggestions for a good README
+### Prohibited Sources
+- Real estate blogs
+- Law firm summaries
+- Realtor websites
+- News articles
+- Forums and social media
+- Investor websites
+- Third-party zoning summaries
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+Only government-issued legal documents may be used as authoritative sources.
 
-## Name
-Choose a self-explaining name for your project.
+---
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+## System Architecture
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+### Core Modules
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+- Location Module
+- Jurisdiction Discovery Module
+- Government Source Verification Module
+- Zoning Research Module
+- Legal Research Module
+- Development Opportunity Module
+- Buildability Analysis Module
+- Financial Analysis Module
+- Strategy Engine Module
+- Buyer Opportunity Discovery Module
+- AI Research Assistant Module
+- Report Generation Module
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+---
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+## Output Types
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+ParcelPlanner generates:
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+- Property feasibility reports
+- Zoning compliance breakdowns
+- Development opportunity matrices
+- Financial investment models
+- Jurisdiction comparison reports
+- Buyer opportunity rankings
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+Export formats:
+- Markdown
+- JSON
+- HTML
+- PDF
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+---
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+## Example Use Cases
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+### Property Owner
+> “Can I build an ADU on my property in Miami-Dade?”
 
-## License
-For open source projects, say how it is licensed.
+ParcelPlanner responds with:
+- Zoning classification
+- ADU legality
+- Size restrictions
+- Permit requirements
+- Official ordinance citations
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+---
+
+### Property Buyer
+> “Where can I buy land where I can build a detached rental unit?”
+
+ParcelPlanner responds with:
+- Ranked municipalities
+- Legal allowances by jurisdiction
+- Minimum lot requirements
+- Zoning conditions
+- Acquisition guidance
+
+---
+
+### Investor Strategy
+> “I want $2,000/month rental income from my property.”
+
+ParcelPlanner generates:
+- Feasible development strategies
+- Cost estimates
+- Rental projections
+- ROI analysis
+- Legal feasibility confirmation
+
+---
+
+## Technology Stack (Suggested)
+
+- Frontend: Next.js + TypeScript
+- Backend: Python (FastAPI)
+- Database: PostgreSQL + PostGIS
+- GIS Integration: OpenStreetMap + government GIS layers
+- AI Layer: LLM + RAG over legal documents
+- Document Processing: zoning ordinance parsers
+
+---
+
+## License & Notice Requirements
+
+ParcelPlanner is released under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.   
+By contributing to this project, you agree that your contributions will also be released under this license.
+
+Please note the following:
+
+- All contributions must comply with the **AGPL-3.0+** terms.  
+- Under **Section 7** of the license, all redistributions, forks, and derivative works must preserve attribution to:  
+  **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.
+- The project's **notice.md** file tracks attribution requirements and contributor acknowledgments.   
+  Any update that adds new contributors or modifies attribution should also update `notice.md`. 
+- When submitting a pull request, ensure that any new files maintain the attribution headers where applicable.
+- Network-deployed versions of this software must also remain fully AGPL-3.0+ compliant, including exposure of source code modifications when applicable under the license.
+
+For full legal details, please refer to the AGPL-3.0+ license and the project's `notice.md` file.
