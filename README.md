@@ -761,9 +761,5 @@ For full legal details, please refer to the AGPL-3.0+ license and the project's 
 [https://gitlab.com/Roxanne_Ardary/open-arsenal-specs](https://gitlab.com/Roxanne_Ardary/open-arsenal-specs) 
 
 **Catalog**  
-[Open Arsenal]([https://roxanneardary.com/)  
-[Specification Index](https://roxanneardary.com/wp-content/uploads/spec-index/specification-index.html)
-
-**Catalog**  
 [Open Arsenal](https://roxanneardary.com)  
 [Specification Index](https://roxanneardary.com/wp-content/uploads/spec-index/specification-index.html)  
